@@ -3,14 +3,10 @@ package graph;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Directed graph stored as an array of adjacency lists (textbook Digraph).
- * Vertices are integers 0..V-1. Edge v->w means "v must come before w".
- */
 public class Digraph {
-    private final int V;                 // number of vertices
-    private int E;                       // number of edges
-    private final List<List<Integer>> adj; // adj.get(v) = vertices pointed to by v
+    private final int V;
+    private int E;
+    private final List<List<Integer>> adj;
 
     public Digraph(int V) {
         if (V < 0) throw new IllegalArgumentException("Number of vertices must be non-negative");
@@ -23,7 +19,6 @@ public class Digraph {
     public int V() { return V; }
     public int E() { return E; }
 
-    /** Adds the directed edge v->w. */
     public void addEdge(int v, int w) {
         validateVertex(v);
         validateVertex(w);
@@ -31,7 +26,6 @@ public class Digraph {
         E++;
     }
 
-    /** Vertices adjacent from v (the ones v points to). */
     public Iterable<Integer> adj(int v) {
         validateVertex(v);
         return adj.get(v);

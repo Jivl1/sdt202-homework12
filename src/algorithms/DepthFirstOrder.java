@@ -7,15 +7,11 @@ import java.util.ArrayList;
 import java.util.Deque;
 import java.util.List;
 
-/**
- * DFS vertex orderings (textbook DepthFirstOrder).
- * Reverse postorder of a DAG is a topological order.
- */
 public class DepthFirstOrder {
     private final boolean[] marked;
-    private final List<Integer> pre = new ArrayList<>();   // vertices in preorder
-    private final List<Integer> post = new ArrayList<>();  // vertices in postorder
-    private final Deque<Integer> reversePost = new ArrayDeque<>(); // stack => reverse postorder
+    private final List<Integer> pre = new ArrayList<>();
+    private final List<Integer> post = new ArrayList<>();
+    private final Deque<Integer> reversePost = new ArrayDeque<>();
 
     public DepthFirstOrder(Digraph G) {
         marked = new boolean[G.V()];
@@ -29,7 +25,7 @@ public class DepthFirstOrder {
         for (int w : G.adj(v))
             if (!marked[w]) dfs(G, w);
         post.add(v);
-        reversePost.push(v); // pushed after all descendants => ends up before them
+        reversePost.push(v);
     }
 
     public Iterable<Integer> pre() { return pre; }

@@ -13,10 +13,6 @@ import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Usage: java app.Main [inputFile] [outputFile]
- * Reads course prerequisites, topologically sorts them, writes a valid course sequence.
- */
 public class Main {
     public static void main(String[] args) {
         Path in = Paths.get(args.length > 0 ? args[0] : "data/courses.txt");
@@ -33,7 +29,7 @@ public class Main {
                 int semesterStep = 1;
                 for (int v : topo.order()) result.add(semesterStep++ + ". " + sg.name(v));
             } else {
-                // Impossible to order: report the offending cycle.
+
                 StringBuilder sb = new StringBuilder("ERROR: prerequisite cycle found: ");
                 Iterable<Integer> cycle = new DirectedCycle(G).cycle();
                 String sep = "";

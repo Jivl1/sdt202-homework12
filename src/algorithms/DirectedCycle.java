@@ -5,15 +5,11 @@ import graph.Digraph;
 import java.util.ArrayDeque;
 import java.util.Deque;
 
-/**
- * Finds a directed cycle (textbook DirectedCycle).
- * A cycle among prerequisites means the courses can never be ordered.
- */
 public class DirectedCycle {
-    private final boolean[] marked;   // visited?
-    private final int[] edgeTo;       // edgeTo[w] = vertex we came from to reach w
-    private final boolean[] onStack;  // vertices on the current DFS call stack
-    private Deque<Integer> cycle;     // the cycle found, or null
+    private final boolean[] marked;
+    private final int[] edgeTo;
+    private final boolean[] onStack;
+    private Deque<Integer> cycle;
 
     public DirectedCycle(Digraph G) {
         marked = new boolean[G.V()];
@@ -27,11 +23,11 @@ public class DirectedCycle {
         onStack[v] = true;
         marked[v] = true;
         for (int w : G.adj(v)) {
-            if (cycle != null) return;           // already found one, stop
+            if (cycle != null) return;
             else if (!marked[w]) {
                 edgeTo[w] = v;
                 dfs(G, w);
-            } else if (onStack[w]) {             // back edge => cycle
+            } else if (onStack[w]) {
                 cycle = new ArrayDeque<>();
                 for (int x = v; x != w; x = edgeTo[x]) cycle.push(x);
                 cycle.push(w);
@@ -43,6 +39,5 @@ public class DirectedCycle {
 
     public boolean hasCycle() { return cycle != null; }
 
-    /** Vertices of a cycle (first == last), or null if the graph is acyclic. */
     public Iterable<Integer> cycle() { return cycle; }
 }
