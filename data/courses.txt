@@ -1,0 +1,12 @@
+# Courses from my AUK Canvas dashboard (course: prerequisites)
+# The prerequisite links are modelled by me, not copied from the official curriculum.
+SDT 100 Principles of Programming:
+SDT 101 Object-Oriented Programming: SDT 100 Principles of Programming
+SDT 250 Discrete Mathematical Structures:
+SDT 202 Design and Analysis of Data Structures and Algorithms: SDT 101 Object-Oriented Programming, SDT 250 Discrete Mathematical Structures
+Principles of Database Management: SDT 101 Object-Oriented Programming
+SDT 208 Fundamentals of Backend Development with AI: SDT 101 Object-Oriented Programming, Principles of Database Management
+SDT 212-D AI in Software Engineering: SDT 202 Design and Analysis of Data Structures and Algorithms
+SDT 300 Software Architecture: SDT 208 Fundamentals of Backend Development with AI, SDT 202 Design and Analysis of Data Structures and Algorithms
+GEN 251 Fundamentals of National Resistance:
+SBA 287 Personal Financial Management:

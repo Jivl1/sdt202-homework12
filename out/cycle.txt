@@ -1,0 +1,1 @@
+ERROR: prerequisite cycle found: C -> A -> B -> C

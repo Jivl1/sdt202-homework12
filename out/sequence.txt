@@ -1,0 +1,10 @@
+1. SBA 287 Personal Financial Management
+2. GEN 251 Fundamentals of National Resistance
+3. SDT 250 Discrete Mathematical Structures
+4. SDT 100 Principles of Programming
+5. SDT 101 Object-Oriented Programming
+6. Principles of Database Management
+7. SDT 208 Fundamentals of Backend Development with AI
+8. SDT 202 Design and Analysis of Data Structures and Algorithms
+9. SDT 300 Software Architecture
+10. SDT 212-D AI in Software Engineering
